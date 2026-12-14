@@ -3,7 +3,7 @@ All code, textures, names and art are original and generated procedurally."""
 import os, sys, json, time, math, random, threading, tempfile, urllib.request, shutil, traceback
 
 APP_NAME = "DREAM VINE"
-APP_VERSION = "1.4.0"
+APP_VERSION = "1.4.1"
 REPO = "Teobokki/dream-vine"
 UPDATE_URL = "https://raw.githubusercontent.com/%s/main/latest.json" % REPO
 RELEASES_URL = "https://github.com/%s/releases/latest" % REPO
@@ -498,7 +498,7 @@ class App(ShowBase):
         fb["command"] = togfs; setfs()
         self.text(s, "Controls: WASD move, Mouse look, Space jump (double-tap to fly in Creative), Shift sneak,\n"
                      "Ctrl / double-tap W sprint, Left click break / attack, Right click place / use / eat,\n"
-                     "1-9 / wheel hotbar, E inventory, Esc menu, F2 screenshot, F3 debug, F1 hide HUD",
+                     "1-9 / wheel hotbar, F inventory, E menu, F2 screenshot, F3 debug, F1 hide HUD",
                   (0, -0.42), 0.038, (0.85, 0.85, 0.85, 1))
         def done():
             self.save_settings()

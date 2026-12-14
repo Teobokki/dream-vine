@@ -32,12 +32,12 @@ Use **Check for updates** on the title screen to install new versions. The insta
 | Left click | Break block (hold in Survival) / attack |
 | Right click | Place block / eat food / open Crafting Table |
 | 1-9 / mouse wheel | Select hotbar slot |
-| E | Inventory and crafting |
-| Esc | Game menu (Back to Game, Settings, Save & Quit to Title) |
+| F | Inventory and crafting |
+| E | Game menu / pause (Back to Game, Settings, Save & Quit to Title); press E again to resume. Esc is reserved for the HYPERION DIGITAL EX in-game overlay |
 | F2 | Screenshot to Downloads |
 | F3 | Debug info (FPS, XYZ, chunk, facing...) |
 | F1 | Hide HUD |
-| F9 | Start / stop **EX CREATOR SCREEN RECORDER 2026** (also in the Esc menu); MP4 saved to Downloads |
+| F9 | Start / stop **EX CREATOR SCREEN RECORDER 2026** (also in the E menu); MP4 saved to Downloads |
 
 ## Building from source
 Python 3.11 with `panda3d==1.10.16 numpy==1.26.4 pyinstaller`, then:

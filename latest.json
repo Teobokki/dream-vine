@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/Teobokki/dream-vine/releases/download/v1.4.0/DREAM.VINE.Setup.1.4.0.exe",
-  "installer_url": "https://github.com/Teobokki/dream-vine/releases/download/v1.4.0/DREAM.VINE.Setup.1.4.0.exe",
-  "full_url": "https://github.com/Teobokki/dream-vine/releases/download/v1.4.0/DREAM.VINE.1.4.0.Windows.x64.zip",
-  "portable_url": "https://github.com/Teobokki/dream-vine/releases/download/v1.4.0/DREAM.VINE.Portable.exe",
-  "notes": "Autumn Leaves! Autumn trees and Autumn Forest regions, gently falling leaves (in game and on the main menu), leaf carpets and piles, autumn leaf blocks in Creative, and Vine AI builds in autumn colours when you say autumn/fall."
+  "version": "1.4.1",
+  "url": "https://github.com/Teobokki/dream-vine/releases/download/v1.4.1/DREAM.VINE.Setup.1.4.1.exe",
+  "installer_url": "https://github.com/Teobokki/dream-vine/releases/download/v1.4.1/DREAM.VINE.Setup.1.4.1.exe",
+  "portable_url": "https://github.com/Teobokki/dream-vine/releases/download/v1.4.1/DREAM.VINE.Portable.exe",
+  "notes": "E now opens the pause menu (press E again to resume). Esc no longer pauses: it is reserved for the HYPERION DIGITAL EX in-game overlay and still closes chat, VINE BUILD and the inventory. The inventory moved from E to F. Controls text updated.",
+  "released": "2026-12-14"
 }

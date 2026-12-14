@@ -104,10 +104,11 @@ class Game(DirectObject):
         if self.new_world:
             self._find_spawn()
         self.apply_settings()
-        self.accept("escape", self.on_escape)
+        self.accept("escape", self.on_escape)   # Esc is reserved for the store overlay; it only closes chat / VINE BUILD / inventory
+        self.accept("e", self._k(self.on_pause_key))
         self.accept("wheel_up", lambda: self.scroll(-1)); self.accept("wheel_down", lambda: self.scroll(1))
         self.accept("page_up", lambda: self.chat.scroll(3)); self.accept("page_down", lambda: self.chat.scroll(-3))
-        for k, f in (("e", self.toggle_inventory), ("f3", self.toggle_debug),
+        for k, f in (("f", self.toggle_inventory), ("f3", self.toggle_debug),
                      ("f2", self.screenshot), ("f1", self.toggle_hud), ("f9", self.toggle_recording),
                      ("space", self.on_space), ("w", self.on_w),
                      ("t", self.open_chat), ("enter", self.open_chat), ("/", lambda: self.open_chat("/")),
@@ -367,7 +368,7 @@ class Game(DirectObject):
             self.spawn = [float(v) for v in self.pos]
         self.app.loading_done()
         self.set_capture(True)
-        self.show_toast("Press E for inventory - Esc for menu - F3 debug", 4.0)
+        self.show_toast("Press F for inventory - E for menu - F3 debug", 4.0)
 
     def mesh(self, k):
         old = self.chunk_np.pop(k, None)
@@ -448,7 +449,10 @@ class Game(DirectObject):
             self.close_vinebuild()
         elif self.state == "inventory":
             self.toggle_inventory()
-        elif self.state == "play":
+
+    def on_pause_key(self):
+        """E opens / closes the game menu (pause)."""
+        if self.state == "play":
             self.open_pause()
         elif self.state == "paused":
             self.close_pause()
@@ -504,7 +508,7 @@ class Game(DirectObject):
             self.close_pause()
         rec = self.app.screen_rec
         if rec.start(self.app.downloads_dir()):
-            self.rec_ui.show(); self.show_toast("Recording started  (F9 or Esc menu to stop)", 2.5)
+            self.rec_ui.show(); self.show_toast("Recording started  (F9 or E menu to stop)", 2.5)
         else:
             self.show_toast("Could not start recording: %s" % rec.error, 4)
 
